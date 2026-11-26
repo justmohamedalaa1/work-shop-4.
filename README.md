@@ -1,2 +1,2 @@
 # work-shop-
-![dash](dashboard%201.jpeg)
+![dash.webp](dashboard%201.jpeg)
